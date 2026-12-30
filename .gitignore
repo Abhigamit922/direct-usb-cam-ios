@@ -1,0 +1,18 @@
+# Xcode / Build
+*.xcodeproj/
+*.xcworkspace/
+build/
+DerivedData/
+Payload/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# User-specific
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
